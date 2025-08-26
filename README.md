@@ -1,0 +1,1 @@
+# to-find-out-the-last-digit-of-a-integer-one-using-modulus-function-and-other-not-using-modulus
